@@ -2,12 +2,12 @@
 WhatsApp AI Customer Support Agent 🤖💬 An automated WhatsApp conversational assistant built with n8n, Google Gemini, and conversation memory. Customers send a text message on WhatsApp, the workflow processes it with Gemini, and a reply is sent back automatically.
 
 
+https://github.com/user-attachments/assets/ccec78f3-4d5f-471c-abcf-22b26b6fa72a
 
 https://github.com/user-attachments/assets/edb891fa-b5c8-470c-88e6-2e63c820a2dd
 
 
 
-https://github.com/user-attachments/assets/ccec78f3-4d5f-471c-abcf-22b26b6fa72a
 
 
 
